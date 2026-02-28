@@ -3,7 +3,7 @@
 This project is a mock product website for a "Text-to-Voice AI" startup, designed to demonstrate advanced SEO marketing strategies and technical implementation using Next.js.
 
 ## 🎯 Project Goal
-To showcase how a modern web application can be optimized for search engines from the ground up, combining technical SEO best practices with a robust content strategy.
+To showcase how a modern Next.js web application can be optimized for search engines, with a unique product pivot into **Sports Media Automation via LLM Prompt Engineering**.
 
 ## 🚀 Key Features
 
@@ -16,9 +16,9 @@ To showcase how a modern web application can be optimized for search engines fro
 - **Performance**: Optimized Core Web Vitals with Next.js Image and Font optimization.
 
 ### Content Strategy
-- **Landing Page**: Targeted at high-intent keywords like "AI Voice Generator" and "Text to Speech".
-- **Blog Architecture**: A scalable blog system designed to capture long-tail informational queries (e.g., "Voice cloning ethics").
-- **Features Page**: Detailed product pages to target specific feature-based keywords.
+- **Sports Media Hub**: A dedicated `/sports-media` pillar page targeting high-intent keywords like "Automated Sports Podcast" and "AI Play-by-Play Translation."
+- **Landing Page**: Targeted at broad-intent keywords like "AI Audio for Sports Media".
+- **Blog Architecture**: A scalable blog system designed to capture long-tail informational queries.
 
 ## 🛠️ Tech Stack
 - **Framework**: Next.js 15 (App Router)

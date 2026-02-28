@@ -8,6 +8,7 @@ export default function Home() {
         <div className="container h-16 flex items-center justify-between">
           <div className="font-bold text-xl tracking-tight">Vocalize AI</div>
           <nav className="hidden md:flex gap-6 text-sm font-medium text-[var(--text-muted)]">
+            <Link href="/sports-media" className="text-[var(--primary)] font-semibold transition-colors">Sports Media Hub</Link>
             <Link href="#features" className="hover:text-[var(--foreground)] transition-colors">Voice Lab</Link>
             <Link href="/features" className="hover:text-[var(--foreground)] transition-colors">Dubbing Studio</Link>
             <Link href="/blog" className="hover:text-[var(--foreground)] transition-colors">Resources</Link>
@@ -29,18 +30,18 @@ export default function Home() {
             </div>
             <h1 className="tracking-tight text-5xl md:text-7xl font-bold">
               The Most Realistic <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--primary)] to-[var(--accent)]">AI Audio Platform</span>
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--primary)] to-[var(--accent)]">AI Audio for Sports Media</span>
             </h1>
             <p className="text-xl text-[var(--text-muted)] leading-relaxed max-w-2xl mx-auto">
               Generate top-quality spoken audio in any voice, style, and language.
-              From text to speech to voice cloning and dubbing.
+              Built for broadcast networks, sports marketing, and automated fan podcasts.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center mt-8">
-              <Link href="/signup" className="btn btn-primary text-lg px-8 py-4">
-                Get Started Free
+              <Link href="/sports-media" className="btn btn-primary text-lg px-8 py-4">
+                Explore the Sports Hub
               </Link>
-              <Link href="#demo" className="btn btn-outline text-lg px-8 py-4">
-                Talk to Sales
+              <Link href="/signup" className="btn btn-outline text-lg px-8 py-4">
+                Start Building Free
               </Link>
             </div>
             <div className="mt-12 text-sm text-[var(--text-muted)]">
@@ -118,6 +119,7 @@ export default function Home() {
           <div>
             <div className="font-bold mb-4">Product</div>
             <ul className="space-y-2 text-[var(--text-muted)]">
+              <li><Link href="/sports-media" className="text-[var(--primary)] font-medium">Sports Media AI</Link></li>
               <li><Link href="#" className="hover:text-[var(--foreground)]">Voice Lab</Link></li>
               <li><Link href="#" className="hover:text-[var(--foreground)]">Dubbing Studio</Link></li>
               <li><Link href="#" className="hover:text-[var(--foreground)]">API</Link></li>

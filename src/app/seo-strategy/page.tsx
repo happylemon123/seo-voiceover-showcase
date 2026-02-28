@@ -83,7 +83,26 @@ export default function SEOStrategy() {
                         </section>
 
                         <section>
-                            <h2 className="mb-4 text-[var(--accent)]">3. Performance & Core Web Vitals</h2>
+                            <h2 className="mb-4 text-[var(--accent)]">3. Sports Media Niche Strategy (Pivot)</h2>
+                            <div className="bg-[var(--surface)] p-6 rounded-xl border border-[var(--border)]">
+                                <p className="mb-4 text-[var(--text-muted)]">
+                                    To stand out in a crowded AI space, this project explicitly targets the fast-growing sports media automation niche via LLM Prompt Engineering.
+                                </p>
+                                <ul className="space-y-4">
+                                    <li className="flex gap-4">
+                                        <span className="font-bold min-w-[140px]">Target Keywords:</span>
+                                        <span className="text-[var(--text-muted)]">"Automated Sports Podcast", "AI Play-by-Play Translator", "Sports Marketing AI Automation"</span>
+                                    </li>
+                                    <li className="flex gap-4">
+                                        <span className="font-bold min-w-[140px]">Architecture:</span>
+                                        <span className="text-[var(--text-muted)]">A dedicated pillar page (<code>/sports-media</code>) acts as the hub for sports-specific search intent, demonstrating specialized LLM workflows.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </section>
+
+                        <section>
+                            <h2 className="mb-4 text-[var(--primary)]">4. Performance & Core Web Vitals</h2>
                             <div className="bg-[var(--surface)] p-6 rounded-xl border border-[var(--border)]">
                                 <ul className="space-y-4">
                                     <li className="flex gap-4">
@@ -103,7 +122,7 @@ export default function SEOStrategy() {
                         </section>
 
                         <section>
-                            <h2 className="mb-4 text-[var(--primary)]">4. International SEO (Localization)</h2>
+                            <h2 className="mb-4 text-[var(--secondary)]">5. International SEO (Localization)</h2>
                             <div className="bg-[var(--surface)] p-6 rounded-xl border border-[var(--border)]">
                                 <p className="mb-4 text-[var(--text-muted)]">
                                     Given the global nature of AI Dubbing, we implement strategies to rank in multiple languages.
